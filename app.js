@@ -40,6 +40,7 @@ app.use('/api/v1/roles', require('./routes/roles'));
 app.use('/api/v1/products', require('./routes/products'))
 app.use('/api/v1/categories', require('./routes/categories'))
 app.use('/api/v1/carts', require('./routes/carts'))
+app.use('/api/v1/messages', require('./routes/messages'))
 app.use('/api/v1/upload', require('./routes/upload'))
 // catch 404 and forward to error handler
 app.use(function (req, res, next) {
